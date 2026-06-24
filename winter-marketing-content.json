@@ -2,7 +2,7 @@
 	"get_started_image": {
 		"type": "item",
 		"text": null,
-		"image": "https://raw.githubusercontent.com/jacob-williams14/biggby-marketing-demo/master/biggby_winter_splash.png",
+		"image": "https://cdn.jsdelivr.net/gh/jacob-williams14/biggby-marketing-demo@master/biggby_winter_splash.png",
 		"icon": null,
 		"altText": "Welcome to BIGGBY this winter season"
 	},
