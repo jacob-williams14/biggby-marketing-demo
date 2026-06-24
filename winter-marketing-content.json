@@ -1,4 +1,11 @@
 {
+	"get_started_image": {
+		"type": "item",
+		"text": null,
+		"image": "https://raw.githubusercontent.com/jacob-williams14/biggby-marketing-demo/master/biggby_winter_splash.png",
+		"icon": null,
+		"altText": "Welcome to BIGGBY this winter season"
+	},
 	"home_header": {
 		"type": "text",
 		"text": "FIRST_NAME, winter warmth awaits!"
