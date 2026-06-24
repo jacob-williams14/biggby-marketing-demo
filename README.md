@@ -40,6 +40,15 @@ The JSON structure supports various content types:
 - `product-groups` - Menu category groupings
 - `list` - Structured list items with descriptions
 
+## Endpoints
+
+Use these URLs in the app's dev menu under **General → Marketing Config**:
+
+- **Fall:** `https://cdn.jsdelivr.net/gh/jacob-williams14/biggby-marketing-demo@master/fall-marketing-content.json`
+- **Winter:** `https://cdn.jsdelivr.net/gh/jacob-williams14/biggby-marketing-demo@master/winter-marketing-content.json`
+
+> Note: jsDelivr caches branch refs for up to 7 days. If you push changes and don't see them reflected, use a specific commit SHA in place of `master`.
+
 ## Usage in Development
 
 This repository demonstrates how the mobile application can:
