@@ -1,0 +1,94 @@
+{
+  "data": {
+    "order": {
+      "__typename": "Order",
+      "id": "MOCK-ORDER",
+      "status": {
+        "__typename": "OrderStatus",
+        "status": "ORDER_RECEIVED"
+      },
+      "timePlaced": "2026-07-23T09:15:00.000Z",
+      "storeId": 901,
+      "subTotal": 675,
+      "taxAmount": 41,
+      "tipAmount": 100,
+      "total": 816,
+      "discount": null,
+      "store": {
+        "__typename": "Store",
+        "storeId": 901,
+        "storeType": "STANDARD",
+        "zipCode": "48823",
+        "address1": "270 W Grand River Ave",
+        "address2": null,
+        "city": "East Lansing",
+        "distance": null,
+        "driveThru": true,
+        "driveThruPickup": true,
+        "inStorePickup": true,
+        "latitude": 42.735,
+        "longitude": -84.492,
+        "parkingLotPickup": false,
+        "nickname": "Mock Store 901",
+        "phone": "5173339999",
+        "state": "MI",
+        "status": "OPEN",
+        "monThruThursClose": "21:00",
+        "friClose": "21:00",
+        "satClose": "21:00",
+        "sunClose": "21:00",
+        "monThruThursOpen": "06:00",
+        "friOpen": "06:00",
+        "satOpen": "07:00",
+        "sunOpen": "07:00",
+        "timeZone": "America/Detroit",
+        "terminals": [],
+        "wiFi": true,
+        "oLOEnabled": true,
+        "enableTips": true
+      },
+      "items": [
+        {
+          "__typename": "OrderItem",
+          "id": "mock-item-1",
+          "itemId": 101,
+          "taxAmount": 41,
+          "quantity": 1,
+          "price": 675,
+          "taxRate": 6,
+          "item": {
+            "__typename": "Item",
+            "itemId": 101,
+            "product": {
+              "__typename": "Product",
+              "id": 1,
+              "name": "Caramel Marvel"
+            },
+            "size": {
+              "__typename": "Size",
+              "id": 2,
+              "name": "16 oz",
+              "itemName": "Grande",
+              "itemNamePriority": 1
+            }
+          },
+          "modifiers": [
+            {
+              "__typename": "OrderItemModifier",
+              "quantity": 1,
+              "price": 0,
+              "modifier": {
+                "__typename": "Modifier",
+                "modifierId": 55,
+                "ticketName": "Oat Milk",
+                "itemName": "Oat Milk",
+                "itemNamePriority": 2,
+                "name": "Oat Milk"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
